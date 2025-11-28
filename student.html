@@ -1,0 +1,29 @@
+<form id="studentForm" novalidate>
+  <label for="name">Full name</label>
+  <input id="name" name="name" type="text" required placeholder="name">
+
+  <label for="course">Course</label>
+  <input id="course" name="course" type="text" required placeholder="course">
+
+  <div class="row">
+    <div class="col">
+      <label for="rating">Rating</label>
+      <select id="rating" name="rating" required>
+        <!-- options will be populated by script -->
+      </select>
+    </div>
+
+    <div class="col">
+      <label for="file">Upload screenshot or document</label>
+      
+      <div id="previewArea" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <label for="comments">Comments</label>
+  <textarea id="comments" name="comments" placeholder="Optional feedback or notes"></textarea>
+
+  <button id="submitBtn" type="submit">Submit</button>
+
+  <div id="message" role="status"></div>
+</form>
